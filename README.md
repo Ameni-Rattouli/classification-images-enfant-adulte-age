@@ -24,7 +24,9 @@ Le projet utilise des techniques de traitement d'images et des algorithmes class
 
 **Nom :** `Child-Adult-Elderly.v2i.coco`
 
-**Format :** COCO
+**Source :** [Child/Adult/Elderly Dataset – Roboflow Universe](https://universe.roboflow.com/kpz2/child-adult-elderly)
+
+**Format utilisé :** COCO JSON
 
 **Classes :**
 - Child
@@ -32,6 +34,8 @@ Le projet utilise des techniques de traitement d'images et des algorithmes class
 - Elderly
 
 Le dataset contient des images et des annotations sous forme de boîtes englobantes (*Bounding Boxes*).
+
+Pour télécharger le dataset, accéder à la page Roboflow, sélectionner la version disponible et choisir le format **COCO JSON**.
 
 **Important :** le dataset n'est pas téléchargé automatiquement. Il doit être importé manuellement dans Google Colab.
 
@@ -96,11 +100,16 @@ Une comparaison finale permet d'identifier le modèle présentant les meilleures
 Le projet est réalisé avec **Google Colab**.
 
 1. Ouvrir le notebook `Projet_Classification_Images_VERSION_FINALE.ipynb` dans Google Colab.
-2. Importer manuellement le dataset `Child-Adult-Elderly.v2i.coco.zip` depuis le panneau **Fichiers** de Colab.
-3. Vérifier que le nom du dataset est correct.
-4. Exécuter les cellules du notebook dans l'ordre, de haut en bas.
-5. Consulter les résultats, les matrices de confusion et la comparaison des modèles.
+2. Télécharger le dataset depuis le lien Roboflow indiqué ci-dessus.
+3. Importer manuellement le fichier ZIP du dataset depuis le panneau **Fichiers** de Colab.
+4. Vérifier que le nom du dataset est correct.
+5. Exécuter les cellules du notebook dans l'ordre, de haut en bas.
+6. Consulter les résultats, les matrices de confusion et la comparaison des modèles.
 
 
 
 
+
+École Supérieure d'Économie Numérique — Université de la Manouba
+
+**Année universitaire : 2026–2027**
